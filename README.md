@@ -54,7 +54,7 @@ The project includes five SQL analyses designed to answer important business que
 
 Customers are grouped into spending categories based on their total purchase value.
 
-**Business purpose:** Identify high-value, medium-value and low-value customers to help businesses understand their customer base and develop targeted marketing strategies.
+**Business purpose:** Identify high-value, medium-value and low-value customers to help businesses understand their customer base and develop targeted marketing strategies,The remaining customers were classified as Medium Value" with "3 customers were classified as Medium Value.
 
 **SQL techniques used:** INNER JOIN, SUM(), GROUP BY, CASE statements and ORDER BY.
 
