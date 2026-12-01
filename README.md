@@ -100,3 +100,36 @@ Monthly sales performance is analysed by calculating the number of orders, quant
 - **DB Browser for SQLite:** Database management application used to create tables, populate the database and execute SQL queries.
 - **SQL:** Used for data retrieval, manipulation, aggregation and business analysis.
 - **GitHub:** Used for project documentation, version control and portfolio presentation.
+## Key Business Findings
+
+The analysis produced the following business insights:
+
+### 1. Customer Segmentation
+- 7 customers were classified as High Value, spending 15,000 or more.
+- The remaining customers were classified as Medium Value.
+- No customers fell into the Low Value category.
+
+### 2. Customer Purchasing Behaviour
+- 10 customers placed more than one order.
+- Each of these customers placed 2 orders.
+- This demonstrates repeat purchasing behaviour within the dataset.
+
+### 3. Product Performance
+- The Laptop was the highest revenue-generating product.
+- It generated 47,300 in revenue from 4 units sold.
+- This demonstrates that a product can generate substantial revenue even with relatively low sales volume.
+
+### 4. Revenue by Product Category
+- Computing generated the highest revenue, totalling 63,300.
+- Stationery generated the lowest revenue, totalling 3,200.
+- Computing was the strongest revenue-generating category in the dataset.
+
+### 5. Monthly Sales Trends
+- The dataset recorded 20 orders across the year.
+- May recorded the highest monthly revenue at 22,450.
+- October recorded the lowest monthly revenue at 3,900.
+- Revenue increased during November and December following the decline in October.
+
+### Overall Conclusion
+
+The analysis demonstrates how SQL can be used to investigate customer purchasing behaviour, evaluate product performance, compare category revenue and monitor monthly sales trends. These insights can support business decisions relating to customer engagement, product management and sales performance.
