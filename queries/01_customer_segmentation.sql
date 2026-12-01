@@ -7,13 +7,10 @@ SELECT
     SUM(od.quantity * od.unit_price) AS total_spending,
 
     CASE
-        WHEN SUM(od.quantity * od.unit_price) > 10000
-            THEN 'High Value'
-        WHEN SUM(od.quantity * od.unit_price) >= 5000
-            THEN 'Medium Value'
-        ELSE 'Low Value'
-    END AS customer_category
-
+    WHEN SUM(od.quantity * od.unit_price) >= 15000 THEN 'High Value'
+    WHEN SUM(od.quantity * od.unit_price) >= 10000 THEN 'Medium Value'
+    ELSE 'Low Value'
+END AS customer_category
 FROM Customers AS c
 
 INNER JOIN Orders AS o
