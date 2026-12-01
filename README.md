@@ -45,6 +45,55 @@ The database uses primary and foreign keys to maintain relationships between tab
 
 These relationships allow data from multiple tables to be combined for comprehensive sales analysis.
 
+## SQL Analysis and Business Questions
+
+The project includes five SQL analyses designed to answer important business questions using retail sales data.
+
+### 1. Customer Segmentation
+**File:** `queries/01_customer_segmentation.sql`
+
+Customers are grouped into spending categories based on their total purchase value.
+
+**Business purpose:** Identify high-value, medium-value and low-value customers to help businesses understand their customer base and develop targeted marketing strategies.
+
+**SQL techniques used:** INNER JOIN, SUM(), GROUP BY, CASE statements and ORDER BY.
+
+### 2. Customer Purchasing Behaviour
+**File:** `queries/02_customer_purchasing_behaviour.sql`
+
+This analysis examines how frequently customers make purchases and how much they spend.
+
+**Business purpose:** Identify repeat customers and understand customer purchasing patterns.
+
+**SQL techniques used:** Multiple-table JOINs, COUNT(), SUM(), GROUP BY and HAVING.
+
+### 3. Product Performance
+**File:** `queries/03_product_performance.sql`
+
+Products are evaluated according to the quantities sold and revenue generated.
+
+**Business purpose:** Identify best-selling products, average-performing products and products with lower sales.
+
+**SQL techniques used:** Multiple-table JOINs, aggregate functions, GROUP BY and CASE statements.
+
+### 4. Revenue Analysis by Product Category
+**File:** `queries/04_revenue_analysis.sql`
+
+This analysis compares revenue generated across different product categories and ranks categories according to their revenue contribution.
+
+**Business purpose:** Determine which product categories contribute most to overall sales revenue.
+
+**SQL techniques used:** Multiple-table JOINs, aggregate functions, GROUP BY and window functions, including RANK().
+
+### 5. Monthly Sales Trends
+**File:** `queries/05_monthly_sales_trends.sql`
+
+Monthly sales performance is analysed by calculating the number of orders, quantities sold and revenue generated. Revenue is also compared with the previous available month.
+
+**Business purpose:** Monitor monthly sales performance, identify revenue increases and decreases, and understand changes in business performance over time.
+
+**SQL techniques used:** Common Table Expressions (CTEs), aggregate functions, date functions, LAG() and CASE statements.
+
 ## Tools and Technologies Used
 
 - **SQLite:** Relational database management system used to store and query the retail sales data.
